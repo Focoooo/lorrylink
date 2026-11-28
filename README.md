@@ -1,0 +1,5 @@
+LorryLink is a digital freight and logistics management platform designed to bridge the gap between truck drivers, transport operators, and businesses looking for reliable transportation services. The project aims to modernize the traditional logistics industry by bringing load discovery, freight booking, GPS-based tracking, shipment management, and fleet operations into a single, user-friendly platform.
+
+LorryLink focuses on reducing communication gaps, minimizing empty truck journeys, improving operational efficiency, and increasing transparency throughout the transportation process. Its mobile-friendly interface is designed to make freight management more accessible to both independent truck drivers and logistics companies.
+
+Developed as an interactive prototype, this project explores how modern web technologies, automation, and location-based services can solve real-world challenges in the logistics and supply chain industry. The long-term vision is to create a smarter, more connected, cost-effective, and sustainable road transportation ecosystem.
